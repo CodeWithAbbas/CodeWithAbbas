@@ -1,16 +1,20 @@
 # Abbas Ali
 
-FPGA and RTL engineer. PhD candidate in Electrical and Computer Engineering at the University of Michigan-Dearborn, working on hardware security in the ISSF Laboratory.
+I am an FPGA and RTL engineer and a PhD candidate working on hardware security at the University of Michigan-Dearborn.
 
-**Open to Summer 2027 internships** in RTL design, design verification, and FPGA/SoC engineering.
+**Open to Summer 2027 internships** in hardware security, FPGA and RTL design, hardware validation, and AI hardware.
 
 [Website](https://codewithabbas.github.io) · [Resume](https://codewithabbas.github.io/assets/pdf/AbbasAli_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/engr-abbasali/) · [Google Scholar](https://scholar.google.com/citations?user=he1jXaIAAAAJ) · mrabbas@umich.edu
 
-## What I work on
+## What are you hiring for?
 
-- **Hardware fingerprinting:** identifying embedded devices from the analog shape of their switching signals. [Paper at USENIX VehicleSec '26](https://www.usenix.org/conference/vehiclesec26/presentation/ali), with a [public artifact](https://zenodo.org/records/19666939) (Available, Functional, Reproduced).
-- **FPGA data paths:** AXI, DMA, and PS/PL design on Zynq-7000. Two years as Lead FPGA Engineer at [IntelliFPGA](https://www.intellifpga.com/about).
-- **Hardware-aware algorithms:** MACD, RSI, and Aroon trading indicators on Zynq. [Paper in Alexandria Engineering Journal, 2024](https://doi.org/10.1016/j.aej.2024.03.064).
+| Role | My evidence |
+|---|---|
+| [Hardware security](https://codewithabbas.github.io/#hardware-security) | First author, [USENIX VehicleSec '26](https://www.usenix.org/conference/vehiclesec26/presentation/ali), with all three [artifact](https://zenodo.org/records/19666939) badges. 99.5% real-time accuracy under controlled mounting on eight devices. |
+| [FPGA and RTL design](https://codewithabbas.github.io/#fpga-rtl) | Two years as Lead FPGA Engineer at [IntelliFPGA](https://www.intellifpga.com/about): AXI, DMA, and PS/PL on Zynq, and a Stratix 10 migration. MACD datapath 30x faster than software ([AEJ, 2024](https://doi.org/10.1016/j.aej.2024.03.064)). |
+| [Validation and bring-up](https://codewithabbas.github.io/#validation) | AD9467 ADC and AD9517 clock path end to end. Debug from ModelSim and Questa to ILA on hardware. |
+| [AI hardware](https://codewithabbas.github.io/#ai-hardware) | Coursework: INT8 CNN from PyTorch to FPGA, 89% on hardware at 101 MHz. Pipelined MAC engines in VHDL. |
+| [Signal and ADC systems](https://codewithabbas.github.io/#signal-systems) | 125 MS/s, 14-bit capture on Red Pitaya. AD9467 capture on Zynq with DMA into DDR ([IEEE CSR 2025](https://doi.org/10.1109/CSR64739.2025.11130113)). |
 
 ## Selected repositories
 
