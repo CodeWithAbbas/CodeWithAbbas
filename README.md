@@ -11,7 +11,7 @@ I am an FPGA and RTL engineer and a PhD candidate working on hardware security a
 | Area | Work |
 |---|---|
 | [Hardware security](https://codewithabbas.github.io/expertise/#hardware-security) | First author, [USENIX VehicleSec '26](https://www.usenix.org/conference/vehiclesec26/presentation/ali), with all three [artifact](https://zenodo.org/records/19666939) badges. 99.5% real-time accuracy under controlled mounting on eight devices. |
-| [FPGA and RTL design](https://codewithabbas.github.io/expertise/#fpga-rtl) | Two years as Lead FPGA Engineer at [IntelliFPGA](https://www.intellifpga.com/about): AXI, DMA, and PS/PL on Zynq, and a Stratix 10 migration. MACD datapath 30x faster than software ([AEJ, 2024](https://doi.org/10.1016/j.aej.2024.03.064)). |
+| [FPGA and RTL design](https://codewithabbas.github.io/expertise/#fpga-rtl) | Two years as Lead FPGA Engineer at IntelliFPGA: AXI, DMA, and PS/PL on Zynq, and a Stratix 10 migration. MACD datapath 30x faster than software ([AEJ, 2024](https://doi.org/10.1016/j.aej.2024.03.064)). |
 | [Validation and bring-up](https://codewithabbas.github.io/expertise/#validation) | AD9467 ADC and AD9517 clock path end to end. Debug from ModelSim and Questa to ILA on hardware. |
 | [AI hardware](https://codewithabbas.github.io/expertise/#ai-hardware) | Led a three-person course project: traffic sign CNN from PyTorch to PYNQ-Z2 with Vitis HLS and AXI. Hardware matched software on all 100 test images. |
 | [Signal and ADC systems](https://codewithabbas.github.io/expertise/#signal-systems) | 125 MS/s, 14-bit capture on Red Pitaya. AD9467 capture on Zynq with DMA into DDR ([IEEE CSR 2025](https://doi.org/10.1109/CSR64739.2025.11130113)). |
